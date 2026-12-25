@@ -67,7 +67,7 @@
   /* header */
   header{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--bg) 88%,transparent);
     backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-  .bar{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+  .bar{display:flex;align-items:center;justify-content:space-between;padding-top:16px;padding-bottom:16px}
   .mark{font-family:var(--serif);font-size:21px;font-weight:600;letter-spacing:-.01em;text-decoration:none;display:inline-flex;align-items:center}
   .mark .dot{width:9px;height:9px;background:var(--accent);border-radius:2px;margin-left:7px}
   .navlinks{display:flex;align-items:center;gap:24px;font-family:var(--mono);font-size:13px;color:var(--ink-soft)}
@@ -148,7 +148,7 @@
     .rv{opacity:1;transform:none;transition:none}
     .btn,.card{transition:none}
   }
-  @media(max-width:680px){.navlinks .nlink{display:none}}
+  @media(max-width:680px){.navlinks .nlink{display:none}.navlinks .nlink.keep{display:inline}}
 </style>
 </head>
 <body>
@@ -160,6 +160,7 @@
     <div class="navlinks">
       <a class="nlink" href="#proyectos" data-i18n="nav_projects">proyectos</a>
       <a class="nlink" href="#estudio" data-i18n="nav_studio">estudio</a>
+      <a class="nlink keep" href="/libros/" data-i18n="nav_books">libros</a>
       <a class="nlink" href="#contacto" data-i18n="nav_contact">contacto</a>
       <div class="tools">
         <button class="iconbtn" id="lang" aria-label="Switch to English">EN</button>
@@ -255,6 +256,7 @@
 <footer>
   <div class="wrap foot">
     <span>© <span id="year">2026</span> Rookie Works</span>
+    <a href="/libros/" data-i18n="nav_books">libros</a>
     <a href="privacy.html" id="privacy" data-i18n="foot_privacy">Política de privacidad</a>
     <span class="made"><i>◆</i> <span data-i18n="foot_made">Hecho en Venezuela</span></span>
   </div>
@@ -285,7 +287,7 @@
   });
 
   var dict={en:{
-    skip:"Skip to content", nav_projects:"projects", nav_studio:"studio", nav_contact:"contact",
+    skip:"Skip to content", nav_projects:"projects", nav_studio:"studio", nav_books:"books", nav_contact:"contact",
     hero_eyebrow:"independent software studio", hero_h1a:"One thing,", hero_h1b:"done well.",
     hero_sub:"An independent software studio. Games, utilities and tools — one at a time, done right. From Venezuela.",
     hero_cta:"See what we build →", meta_proj:"project", meta_state:"on Google Play",

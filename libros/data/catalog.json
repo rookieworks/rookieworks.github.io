@@ -1,0 +1,50 @@
+{
+  "series": {
+    "author": "R. Fermín",
+    "title_es": "Libros de colorear de viaje",
+    "title_en": "Travel coloring books",
+    "intro_es": "Paisajes reales dibujados a partir de fotografías de viaje. Cada libro reúne las fotos originales a color de sus láminas, para colorear con la referencia a la vista.",
+    "intro_en": "Real landscapes drawn from travel photographs. Each book gathers the original color photos of its plates, so you can color with the reference in view."
+  },
+  "books": [
+    {
+      "slug": "gran-sabana",
+      "status": "available",
+      "data": "/libros/gran-sabana/gran_sabana.json",
+      "json": "gran_sabana.json",
+      "plates": 41,
+      "title_es": "Gran Sabana: Libro de Colorear",
+      "title_en": "Gran Sabana: Coloring Book",
+      "blurb_es": "41 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "41 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/gran-sabana/cover-es.jpg",
+      "cover_en": "/libros/gran-sabana/cover-en.jpg",
+      "cover_width": 1000,
+      "cover_height": 1000
+    },
+    {
+      "slug": "margarita-vol-1",
+      "status": "available",
+      "data": "/libros/margarita-vol-1/margarita_vol1.json",
+      "json": "margarita_vol1.json",
+      "plates": 48,
+      "title_es": "Isla de Margarita Vol. 1: Libro de Colorear",
+      "title_en": "Margarita Island Vol. 1: Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/margarita-vol-1/cover-es.jpg",
+      "cover_en": "/libros/margarita-vol-1/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
+    }
+  ],
+  "upcoming": [
+    {
+      "slug": "merida",
+      "title_es": "Mérida",
+      "title_en": "Mérida",
+      "note_es": "Próximamente",
+      "note_en": "Coming soon"
+    }
+  ]
+}
