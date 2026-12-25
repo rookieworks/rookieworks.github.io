@@ -177,7 +177,7 @@
     });
     plates.forEach(function(p){
       var titleP=lang==='en'?p.title_en:p.title_es;
-      var noteP=lang==='en'?(p.note_en||t(lang,'photo_note')):(p.note_es||t(lang,'photo_note'));
+      var noteP=lang==='en'?(p.note_en||p.desc_en||t(lang,'photo_note')):(p.note_es||p.desc_es||t(lang,'photo_note'));
       document.querySelectorAll('[data-plate="'+p.slug+'"] [data-plate-title]').forEach(function(el){ el.textContent=titleP; });
       document.querySelectorAll('[data-plate-page="'+p.slug+'"] [data-plate-title]').forEach(function(el){ el.textContent=titleP; });
       document.querySelectorAll('[data-plate-page="'+p.slug+'"] [data-plate-note]').forEach(function(el){ el.textContent=noteP; });
@@ -191,6 +191,12 @@
       if(current){
         var ptitle=lang==='en'?current.title_en:current.title_es;
         document.title=current.slug+' · '+ptitle+' — '+(lang==='en'?book.title_en:book.title_es);
+        var noteEl=document.querySelector('[data-plate-note]');
+        if(noteEl){
+          noteEl.textContent=lang==='en'
+            ?(current.note_en||current.desc_en||t(lang,'photo_note'))
+            :(current.note_es||current.desc_es||t(lang,'photo_note'));
+        }
       }
     }
   }

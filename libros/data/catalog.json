@@ -18,17 +18,27 @@
       "blurb_es": "41 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
       "blurb_en": "41 real landscapes of Venezuela, with the original color photos for every plate.",
       "cover_es": "/libros/gran-sabana/cover-es.jpg",
-      "cover_en": "/libros/gran-sabana/cover-en.jpg"
+      "cover_en": "/libros/gran-sabana/cover-en.jpg",
+      "cover_width": 1000,
+      "cover_height": 1000
+    },
+    {
+      "slug": "margarita-vol-1",
+      "status": "available",
+      "data": "/libros/margarita-vol-1/margarita_vol1.json",
+      "json": "margarita_vol1.json",
+      "plates": 48,
+      "title_es": "Isla de Margarita Vol. 1: Libro de Colorear",
+      "title_en": "Margarita Island Vol. 1: Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/margarita-vol-1/cover-es.jpg",
+      "cover_en": "/libros/margarita-vol-1/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
     }
   ],
   "upcoming": [
-    {
-      "slug": "margarita-vol-1",
-      "title_es": "Margarita Vol. 1",
-      "title_en": "Margarita Vol. 1",
-      "note_es": "Próximamente",
-      "note_en": "Coming soon"
-    },
     {
       "slug": "merida",
       "title_es": "Mérida",

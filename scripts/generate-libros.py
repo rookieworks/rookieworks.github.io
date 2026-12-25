@@ -124,10 +124,12 @@ def generate_catalog(catalog: dict) -> None:
     for book in catalog.get("books", []):
         if book.get("status") != "available":
             continue
+        cw = book.get("cover_width", 1000)
+        ch = book.get("cover_height", 1000)
         cards.append(f"""    <a class="card" href="/libros/{e(book['slug'])}/" data-lang-href="/libros/{e(book['slug'])}/" data-book-card="{e(book['slug'])}">
       <div class="covers">
-        <img src="{e(book['cover_es'])}" alt="{e(book['title_es'])}" width="1000" height="1000" loading="lazy">
-        <img src="{e(book['cover_en'])}" alt="{e(book['title_en'])}" width="1000" height="1000" loading="lazy">
+        <img src="{e(book['cover_es'])}" alt="{e(book['title_es'])}" width="{e(cw)}" height="{e(ch)}" loading="lazy">
+        <img src="{e(book['cover_en'])}" alt="{e(book['title_en'])}" width="{e(cw)}" height="{e(ch)}" loading="lazy">
       </div>
       <p class="chip" data-i18n="available">Disponible</p>
       <h3 data-book-title>{e(book['title_es'])}</h3>
@@ -188,6 +190,8 @@ def generate_book(book: dict) -> None:
     if book.get("isbn_en"):
         isbn_bits.append(f"ISBN EN {e(book['isbn_en'])}")
     isbn_html = " · ".join(isbn_bits)
+    cover_w = book.get("cover_width", 1000)
+    cover_h = book.get("cover_height", 1000)
 
     page = (
         chrome(
@@ -204,11 +208,11 @@ def generate_book(book: dict) -> None:
 <section class="book-hero wrap">
   <div class="cover-pair">
     <figure>
-      <img src="/libros/{e(slug)}/cover-es.jpg" alt="{e(book['title_es'])}" width="1000" height="1000">
+      <img src="/libros/{e(slug)}/cover-es.jpg" alt="{e(book['title_es'])}" width="{e(cover_w)}" height="{e(cover_h)}">
       <figcaption data-i18n="covers_es">Edición en español</figcaption>
     </figure>
     <figure>
-      <img src="/libros/{e(slug)}/cover-en.jpg" alt="{e(book['title_en'])}" width="1000" height="1000">
+      <img src="/libros/{e(slug)}/cover-en.jpg" alt="{e(book['title_en'])}" width="{e(cover_w)}" height="{e(cover_h)}">
       <figcaption data-i18n="covers_en">Edición en inglés</figcaption>
     </figure>
   </div>
@@ -244,7 +248,8 @@ def generate_book(book: dict) -> None:
 def generate_plate(book: dict, plate: dict, prev_plate: dict | None, next_plate: dict | None) -> None:
     slug = book["slug"]
     total = f"{len(book['plates']):02d}"
-    note = plate.get("note_es") or "Foto original a color de esta lámina."
+    note = plate.get("note_es") or plate.get("desc_es") or "Foto original a color de esta lámina."
+    short_title = (book.get("title_es") or "").split(":")[0]
     prev_html = (
         f'<a href="/libros/{e(slug)}/{e(prev_plate["slug"])}/" data-lang-href="/libros/{e(slug)}/{e(prev_plate["slug"])}/" data-i18n="prev">← Anterior</a>'
         if prev_plate
@@ -258,7 +263,7 @@ def generate_plate(book: dict, plate: dict, prev_plate: dict | None, next_plate:
     page = (
         chrome(
             f"{plate['slug']} · {plate['title_es']} — {book['title_es']}",
-            f"{plate['title_es']}. Foto original a color de la lámina {plate['slug']} de {book['title_es']}.",
+            f"{plate['title_es']}. {note}",
             f"{SITE}/libros/{slug}/{plate['slug']}/",
             og_image=f"{SITE}/libros/{slug}/{plate['image']}",
         )
@@ -282,7 +287,7 @@ def generate_plate(book: dict, plate: dict, prev_plate: dict | None, next_plate:
     {next_html}
   </nav>
   <div class="backlinks">
-    <a href="/libros/{e(slug)}/" data-lang-href="/libros/{e(slug)}/" data-see-all>Ver las {len(book['plates'])} fotos de Gran Sabana</a>
+    <a href="/libros/{e(slug)}/" data-lang-href="/libros/{e(slug)}/" data-see-all>Ver las {len(book['plates'])} fotos de {e(short_title)}</a>
     <a href="/libros/" data-lang-href="/libros/" data-i18n="see_catalog">Catálogo de libros</a>
   </div>
 </main>
@@ -311,8 +316,47 @@ def main() -> None:
             continue
         book = load_json(book_json_path(entry))
         book["_json"] = entry.get("json") or Path(entry.get("data", "gran_sabana.json")).name
+        book["cover_width"] = entry.get("cover_width", book.get("cover_width", 1000))
+        book["cover_height"] = entry.get("cover_height", book.get("cover_height", 1000))
         generate_book(book)
-    print("Generated catalog, book indexes, and plate pages.")
+    write_sitemap(catalog)
+    print("Generated catalog, book indexes, plate pages, and sitemap entries.")
+
+
+def write_sitemap(catalog: dict) -> None:
+    path = ROOT / "sitemap.xml"
+    text = path.read_text(encoding="utf-8")
+    marker = "https://rookieworks.github.io/libros/"
+    if marker in text:
+        head, rest = text.split("  <url>\n    <loc>https://rookieworks.github.io/libros/</loc>", 1)
+        # Keep the pre-libros portion; drop the previous libros block through </urlset>.
+        prefix = head.rstrip() + "\n"
+    else:
+        prefix = text.split("</urlset>")[0].rstrip() + "\n"
+
+    urls = [
+        (f"{SITE}/libros/", "0.8"),
+    ]
+    for entry in catalog.get("books", []):
+        if entry.get("status") != "available":
+            continue
+        slug = entry["slug"]
+        urls.append((f"{SITE}/libros/{slug}/", "0.8"))
+        book = load_json(book_json_path(entry))
+        for plate in book.get("plates", []):
+            urls.append((f"{SITE}/libros/{slug}/{plate['slug']}/", "0.6"))
+
+    blocks = []
+    for loc, pri in urls:
+        blocks.append(
+            "  <url>\n"
+            f"    <loc>{loc}</loc>\n"
+            "    <lastmod>2026-12-25</lastmod>\n"
+            "    <changefreq>monthly</changefreq>\n"
+            f"    <priority>{pri}</priority>\n"
+            "  </url>"
+        )
+    path.write_text(prefix + "\n".join(blocks) + "\n</urlset>\n", encoding="utf-8")
 
 
 if __name__ == "__main__":
