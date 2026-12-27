@@ -36,15 +36,52 @@
       "cover_en": "/libros/margarita-vol-1/cover-en.jpg",
       "cover_width": 1200,
       "cover_height": 1200
+    },
+    {
+      "slug": "merida-vol-1",
+      "status": "available",
+      "data": "/libros/merida-vol-1/merida_vol1.json",
+      "json": "merida_vol1.json",
+      "plates": 48,
+      "title_es": "Mérida Vol. 1: Libro de Colorear",
+      "title_en": "Mérida Vol. 1: Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/merida-vol-1/cover-es.jpg",
+      "cover_en": "/libros/merida-vol-1/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
+    },
+    {
+      "slug": "merida-vol-2",
+      "status": "available",
+      "data": "/libros/merida-vol-2/merida_vol2.json",
+      "json": "merida_vol2.json",
+      "plates": 48,
+      "title_es": "Mérida Vol. 2: Libro de Colorear",
+      "title_en": "Mérida Vol. 2: Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/merida-vol-2/cover-es.jpg",
+      "cover_en": "/libros/merida-vol-2/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
+    },
+    {
+      "slug": "merida-vol-3",
+      "status": "available",
+      "data": "/libros/merida-vol-3/merida_vol3.json",
+      "json": "merida_vol3.json",
+      "plates": 48,
+      "title_es": "Mérida Vol. 3: Libro de Colorear",
+      "title_en": "Mérida Vol. 3: Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/merida-vol-3/cover-es.jpg",
+      "cover_en": "/libros/merida-vol-3/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
     }
   ],
-  "upcoming": [
-    {
-      "slug": "merida",
-      "title_es": "Mérida",
-      "title_en": "Mérida",
-      "note_es": "Próximamente",
-      "note_en": "Coming soon"
-    }
-  ]
+  "upcoming": []
 }
