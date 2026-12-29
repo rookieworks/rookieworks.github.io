@@ -80,15 +80,15 @@
       "stem": "CIMG1206",
       "bloque_es": "Valles y pueblos",
       "bloque_en": "Valleys & Villages",
-      "title_es": "Techos de la ciudad con la montaña entre nubes",
-      "title_en": "City Rooftops with the Mountain in the Clouds",
-      "desc_es": "Los techos de teja de la ciudad se agrupan en primer plano, mientras una gran montaña se levanta detrás, envuelta en nubes bajas. Desde muchos barrios de Mérida, la montaña siempre está a la vista.",
-      "desc_en": "The city's tiled rooftops cluster in the foreground, while a great mountain rises behind them, wrapped in low clouds. From many neighborhoods of Mérida, the mountain is always in view.",
+      "title_es": "Ciudad de Mérida con vista al páramo",
+      "title_en": "The City of Mérida with a View of the Páramo",
+      "desc_es": "Los techos de teja de la ciudad de Mérida se agrupan en primer plano, mientras el páramo y la gran montaña se levantan detrás, envueltos en nubes bajas.",
+      "desc_en": "The tiled rooftops of the city of Mérida cluster in the foreground, while the páramo and the great mountain rise behind them, wrapped in low clouds.",
       "image": "fotos/05.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Los techos de teja de la ciudad se agrupan en primer plano, mientras una gran montaña se levanta detrás, envuelta en nubes bajas. Desde muchos barrios de Mérida, la montaña siempre está a la vista.",
-      "note_en": "The city's tiled rooftops cluster in the foreground, while a great mountain rises behind them, wrapped in low clouds. From many neighborhoods of Mérida, the mountain is always in view."
+      "note_es": "Los techos de teja de la ciudad de Mérida se agrupan en primer plano, mientras el páramo y la gran montaña se levantan detrás, envueltos en nubes bajas.",
+      "note_en": "The tiled rooftops of the city of Mérida cluster in the foreground, while the páramo and the great mountain rise behind them, wrapped in low clouds."
     },
     {
       "num": 6,
@@ -400,15 +400,15 @@
       "stem": "CIMG2955",
       "bloque_es": "Cordilleras, nubes y alta montaña",
       "bloque_en": "Ranges, Clouds & High Mountains",
-      "title_es": "Quebrada y ladera de páramo con sendero, vistas desde arriba",
-      "title_en": "Páramo Gorge and Slope with a Path, Seen from Above",
-      "desc_es": "Desde arriba, una quebrada y una ladera de páramo muestran un sendero que serpentea entre piedras y vegetación baja.",
-      "desc_en": "From above, a gorge and a páramo slope reveal a path winding among stones and low vegetation.",
+      "title_es": "Quebrada y ladera de páramo llenas de frailejones",
+      "title_en": "Páramo Gorge and Slope Full of Frailejones",
+      "desc_es": "Desde arriba, una quebrada y una ladera de páramo, llenas de frailejones, muestran un sendero que serpentea entre piedras y las rosetas claras de estas plantas.",
+      "desc_en": "From above, a gorge and a páramo slope, full of frailejones, reveal a path winding among stones and the pale rosettes of these plants.",
       "image": "fotos/25.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Desde arriba, una quebrada y una ladera de páramo muestran un sendero que serpentea entre piedras y vegetación baja.",
-      "note_en": "From above, a gorge and a páramo slope reveal a path winding among stones and low vegetation."
+      "note_es": "Desde arriba, una quebrada y una ladera de páramo, llenas de frailejones, muestran un sendero que serpentea entre piedras y las rosetas claras de estas plantas.",
+      "note_en": "From above, a gorge and a páramo slope, full of frailejones, reveal a path winding among stones and the pale rosettes of these plants."
     },
     {
       "num": 26,
@@ -416,15 +416,15 @@
       "stem": "P1000311",
       "bloque_es": "Cordilleras, nubes y alta montaña",
       "bloque_en": "Ranges, Clouds & High Mountains",
-      "title_es": "Carretera de montaña en curva junto a una ladera con niebla",
-      "title_en": "Mountain Road Curving beside a Misty Slope",
-      "desc_es": "Una carretera de montaña traza una curva junto a una ladera rocosa, mientras la niebla cubre el paisaje. Las carreteras andinas suben entre curvas y neblina.",
-      "desc_en": "A mountain road curves beside a rocky slope, while mist covers the landscape. Andean roads climb through curves and mist.",
+      "title_es": "Pico El Águila (Collado del Cóndor)",
+      "title_en": "Pico El Águila (Collado del Cóndor)",
+      "desc_es": "En Pico El Águila, o Collado del Cóndor, una carretera de montaña traza una curva junto a una ladera rocosa, mientras la niebla cubre el paisaje. Este paso de la Carretera Trasandina, a 4.118 m s. n. m., es el paso vial más alto de Venezuela.",
+      "desc_en": "At Pico El Águila, or Collado del Cóndor, a mountain road curves beside a rocky slope while mist covers the landscape. This pass on the Trans-Andean Highway, at 4,118 m (13,510 ft), is the highest road pass in Venezuela.",
       "image": "fotos/26.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Una carretera de montaña traza una curva junto a una ladera rocosa, mientras la niebla cubre el paisaje. Las carreteras andinas suben entre curvas y neblina.",
-      "note_en": "A mountain road curves beside a rocky slope, while mist covers the landscape. Andean roads climb through curves and mist."
+      "note_es": "En Pico El Águila, o Collado del Cóndor, una carretera de montaña traza una curva junto a una ladera rocosa, mientras la niebla cubre el paisaje. Este paso de la Carretera Trasandina, a 4.118 m s. n. m., es el paso vial más alto de Venezuela.",
+      "note_en": "At Pico El Águila, or Collado del Cóndor, a mountain road curves beside a rocky slope while mist covers the landscape. This pass on the Trans-Andean Highway, at 4,118 m (13,510 ft), is the highest road pass in Venezuela."
     },
     {
       "num": 27,
@@ -432,15 +432,15 @@
       "stem": "CIMG2921",
       "bloque_es": "Páramo, jardines y naturaleza cercana",
       "bloque_en": "Páramo, Gardens & Nearby Nature",
-      "title_es": "Colina boscosa con un mirador blanco",
-      "title_en": "Forested Hill with a White Lookout",
-      "desc_es": "Una colina cubierta de bosque se levanta con un mirador blanco en lo alto y montañas al fondo. Los miradores permiten contemplar el paisaje andino desde arriba.",
-      "desc_en": "A forested hill rises with a white lookout at the top and mountains in the distance. Lookouts offer views of the Andean landscape from above.",
+      "title_es": "Vista desde el Teleférico de Mérida sobre una colina boscosa",
+      "title_en": "View from the Mérida Cable Car over a Forested Hill",
+      "desc_es": "Desde el Teleférico de Mérida, una colina cubierta de bosque se levanta con una construcción blanca en lo alto y montañas al fondo. Los cables del teleférico cruzan la parte alta de la vista.",
+      "desc_en": "From the Mérida Cable Car, a forested hill rises with a white building at the top and mountains in the distance. The cable car lines cross the upper part of the view.",
       "image": "fotos/27.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Una colina cubierta de bosque se levanta con un mirador blanco en lo alto y montañas al fondo. Los miradores permiten contemplar el paisaje andino desde arriba.",
-      "note_en": "A forested hill rises with a white lookout at the top and mountains in the distance. Lookouts offer views of the Andean landscape from above."
+      "note_es": "Desde el Teleférico de Mérida, una colina cubierta de bosque se levanta con una construcción blanca en lo alto y montañas al fondo. Los cables del teleférico cruzan la parte alta de la vista.",
+      "note_en": "From the Mérida Cable Car, a forested hill rises with a white building at the top and mountains in the distance. The cable car lines cross the upper part of the view."
     },
     {
       "num": 28,
@@ -512,15 +512,15 @@
       "stem": "CIMG1405",
       "bloque_es": "Páramo, jardines y naturaleza cercana",
       "bloque_en": "Páramo, Gardens & Nearby Nature",
-      "title_es": "Ramas de árbol con musgo y epífitas colgantes",
-      "title_en": "Tree Branches with Moss and Hanging Epiphytes",
-      "desc_es": "De las ramas de un árbol cuelgan mechones de musgo y epífitas, y un farol asoma entre el follaje. Los bosques húmedos de montaña se llenan de plantas que crecen sobre los árboles.",
-      "desc_en": "Strands of moss and epiphytes hang from the branches of a tree, and a lamppost appears among the foliage. Humid mountain forests are full of plants that grow on trees.",
+      "title_es": "Ramas con musgo en el Parque de las Madres",
+      "title_en": "Mossy Branches at Parque de las Madres",
+      "desc_es": "En el Parque de las Madres (Plaza Las Madres), junto al aeropuerto de Mérida, el musgo cubre las ramas de un árbol y de ellas cuelgan epífitas.",
+      "desc_en": "In Parque de las Madres (Plaza Las Madres), next to Mérida's airport, moss covers a tree's branches, with epiphytes hanging from them.",
       "image": "fotos/32.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "De las ramas de un árbol cuelgan mechones de musgo y epífitas, y un farol asoma entre el follaje. Los bosques húmedos de montaña se llenan de plantas que crecen sobre los árboles.",
-      "note_en": "Strands of moss and epiphytes hang from the branches of a tree, and a lamppost appears among the foliage. Humid mountain forests are full of plants that grow on trees."
+      "note_es": "En el Parque de las Madres (Plaza Las Madres), junto al aeropuerto de Mérida, el musgo cubre las ramas de un árbol y de ellas cuelgan epífitas.",
+      "note_en": "In Parque de las Madres (Plaza Las Madres), next to Mérida's airport, moss covers a tree's branches, with epiphytes hanging from them."
     },
     {
       "num": 33,
@@ -528,15 +528,15 @@
       "stem": "CIMG6763",
       "bloque_es": "Páramo, jardines y naturaleza cercana",
       "bloque_en": "Páramo, Gardens & Nearby Nature",
-      "title_es": "Isla circular de piedra con flores en un estanque",
-      "title_en": "Circular Stone Island with Flowers in a Pond",
-      "desc_es": "Una isla circular de piedra, llena de flores, se levanta dentro de un estanque, con postes de madera alrededor. Un rincón de jardín lleno de formas para colorear.",
-      "desc_en": "A circular stone island, full of flowers, rises within a pond, with wooden posts around it. A garden corner full of shapes to color.",
+      "title_es": "Isla circular de piedra con flores en Chorros de Milla",
+      "title_en": "Circular Stone Island with Flowers at Chorros de Milla",
+      "desc_es": "Una isla circular de piedra, llena de flores, se levanta dentro de un estanque, con postes de madera alrededor, en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A circular stone island, full of flowers, rises within a pond, with wooden posts around it, at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/33.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Una isla circular de piedra, llena de flores, se levanta dentro de un estanque, con postes de madera alrededor. Un rincón de jardín lleno de formas para colorear.",
-      "note_en": "A circular stone island, full of flowers, rises within a pond, with wooden posts around it. A garden corner full of shapes to color."
+      "note_es": "Una isla circular de piedra, llena de flores, se levanta dentro de un estanque, con postes de madera alrededor, en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A circular stone island, full of flowers, rises within a pond, with wooden posts around it, at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 34,
@@ -560,15 +560,15 @@
       "stem": "CIMG6837",
       "bloque_es": "Lagunas, embalses y ríos",
       "bloque_en": "Lagoons, Reservoirs & Rivers",
-      "title_es": "Embalse visto desde arriba entre laderas",
-      "title_en": "Reservoir Seen from Above between Slopes",
-      "desc_es": "Desde arriba, un embalse se extiende entre laderas verdes y rocosas. El agua queda como una gran área abierta para colorear.",
-      "desc_en": "From above, a reservoir stretches between green and rocky slopes. The water remains a large open area to color.",
+      "title_es": "Embalse de Santo Domingo visto desde arriba",
+      "title_en": "Santo Domingo Reservoir Seen from Above",
+      "desc_es": "Desde arriba, el Embalse de Santo Domingo, de la Represa José Antonio Páez, se extiende entre laderas verdes y rocosas. El agua queda como una gran área abierta para colorear.",
+      "desc_en": "From above, the Santo Domingo Reservoir, of the José Antonio Páez Dam, stretches between green and rocky slopes. The water remains a large open area to color.",
       "image": "fotos/35.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Desde arriba, un embalse se extiende entre laderas verdes y rocosas. El agua queda como una gran área abierta para colorear.",
-      "note_en": "From above, a reservoir stretches between green and rocky slopes. The water remains a large open area to color."
+      "note_es": "Desde arriba, el Embalse de Santo Domingo, de la Represa José Antonio Páez, se extiende entre laderas verdes y rocosas. El agua queda como una gran área abierta para colorear.",
+      "note_en": "From above, the Santo Domingo Reservoir, of the José Antonio Páez Dam, stretches between green and rocky slopes. The water remains a large open area to color."
     },
     {
       "num": 36,
@@ -576,15 +576,15 @@
       "stem": "CIMG6838",
       "bloque_es": "Lagunas, embalses y ríos",
       "bloque_en": "Lagoons, Reservoirs & Rivers",
-      "title_es": "Valle con un río serpenteante entre montañas verdes",
-      "title_en": "Valley with a Winding River between Green Mountains",
-      "desc_es": "Un río serpentea por el fondo de un valle entre montañas verdes, con nubes bajas sobre las laderas.",
-      "desc_en": "A river winds along the floor of a valley between green mountains, with low clouds over the slopes.",
+      "title_es": "Valle del Embalse de Santo Domingo",
+      "title_en": "Valley of the Santo Domingo Reservoir",
+      "desc_es": "El agua del Embalse de Santo Domingo, de la Represa José Antonio Páez, recorre el fondo de un valle entre montañas verdes, con nubes bajas sobre las laderas.",
+      "desc_en": "The water of the Santo Domingo Reservoir, of the José Antonio Páez Dam, runs along the floor of a valley between green mountains, with low clouds over the slopes.",
       "image": "fotos/36.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Un río serpentea por el fondo de un valle entre montañas verdes, con nubes bajas sobre las laderas.",
-      "note_en": "A river winds along the floor of a valley between green mountains, with low clouds over the slopes."
+      "note_es": "El agua del Embalse de Santo Domingo, de la Represa José Antonio Páez, recorre el fondo de un valle entre montañas verdes, con nubes bajas sobre las laderas.",
+      "note_en": "The water of the Santo Domingo Reservoir, of the José Antonio Páez Dam, runs along the floor of a valley between green mountains, with low clouds over the slopes."
     },
     {
       "num": 37,
@@ -608,15 +608,15 @@
       "stem": "CIMG6748",
       "bloque_es": "Lagunas, embalses y ríos",
       "bloque_en": "Lagoons, Reservoirs & Rivers",
-      "title_es": "Laguna con pabellón y bosque",
-      "title_en": "Lagoon with a Pavilion and Forest",
-      "desc_es": "Una laguna tranquila se extiende frente a un pabellón con terraza, un muro de piedra y el bosque alrededor.",
-      "desc_en": "A calm lagoon stretches in front of a pavilion with a terrace, a stone wall and the surrounding forest.",
+      "title_es": "Laguna de los Patos en Chorros de Milla",
+      "title_en": "Laguna de los Patos at Chorros de Milla",
+      "desc_es": "La Laguna de los Patos, en el Parque Zoológico Chorros de Milla, se extiende frente a un pabellón con terraza, un muro de piedra y el bosque alrededor.",
+      "desc_en": "Laguna de los Patos, at Chorros de Milla Zoological Park, stretches in front of a pavilion with a terrace, a stone wall and the surrounding forest.",
       "image": "fotos/38.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Una laguna tranquila se extiende frente a un pabellón con terraza, un muro de piedra y el bosque alrededor.",
-      "note_en": "A calm lagoon stretches in front of a pavilion with a terrace, a stone wall and the surrounding forest."
+      "note_es": "La Laguna de los Patos, en el Parque Zoológico Chorros de Milla, se extiende frente a un pabellón con terraza, un muro de piedra y el bosque alrededor.",
+      "note_en": "Laguna de los Patos, at Chorros de Milla Zoological Park, stretches in front of a pavilion with a terrace, a stone wall and the surrounding forest."
     },
     {
       "num": 39,
@@ -624,15 +624,15 @@
       "stem": "CIMG6754",
       "bloque_es": "Lagunas, embalses y ríos",
       "bloque_en": "Lagoons, Reservoirs & Rivers",
-      "title_es": "Laguna con muelle de madera y bosque",
-      "title_en": "Lagoon with a Wooden Dock and Forest",
-      "desc_es": "Un muelle de madera se adentra en la laguna desde una orilla de piedra, rodeado de bosque y vegetación.",
-      "desc_en": "A wooden dock reaches into the lagoon from a stone shore, surrounded by forest and vegetation.",
+      "title_es": "Laguna de los Patos con muelle de madera",
+      "title_en": "Laguna de los Patos with a Wooden Dock",
+      "desc_es": "Un muelle de madera se adentra en la Laguna de los Patos, en el Parque Zoológico Chorros de Milla, desde una orilla de piedra rodeada de bosque y vegetación.",
+      "desc_en": "A wooden dock reaches into Laguna de los Patos, at Chorros de Milla Zoological Park, from a stone shore surrounded by forest and vegetation.",
       "image": "fotos/39.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Un muelle de madera se adentra en la laguna desde una orilla de piedra, rodeado de bosque y vegetación.",
-      "note_en": "A wooden dock reaches into the lagoon from a stone shore, surrounded by forest and vegetation."
+      "note_es": "Un muelle de madera se adentra en la Laguna de los Patos, en el Parque Zoológico Chorros de Milla, desde una orilla de piedra rodeada de bosque y vegetación.",
+      "note_en": "A wooden dock reaches into Laguna de los Patos, at Chorros de Milla Zoological Park, from a stone shore surrounded by forest and vegetation."
     },
     {
       "num": 40,
@@ -658,13 +658,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "León recostado",
       "title_en": "Lion Resting",
-      "desc_es": "Un león descansa recostado, con su gran melena alrededor de la cara y las patas extendidas al frente. Su melena ofrece muchas líneas para colorear.",
-      "desc_en": "A lion lies resting, with its great mane around its face and its paws stretched out in front. Its mane offers many lines to color.",
+      "desc_es": "Un león descansa recostado, con su gran melena alrededor de la cara y las patas extendidas al frente. Su melena ofrece muchas líneas para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A lion lies resting, with its great mane around its face and its paws stretched out in front. Its mane offers many lines to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/41.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Un león descansa recostado, con su gran melena alrededor de la cara y las patas extendidas al frente. Su melena ofrece muchas líneas para colorear.",
-      "note_en": "A lion lies resting, with its great mane around its face and its paws stretched out in front. Its mane offers many lines to color."
+      "note_es": "Un león descansa recostado, con su gran melena alrededor de la cara y las patas extendidas al frente. Su melena ofrece muchas líneas para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A lion lies resting, with its great mane around its face and its paws stretched out in front. Its mane offers many lines to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 42,
@@ -674,13 +674,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Jaguar sentado",
       "title_en": "Jaguar Sitting",
-      "desc_es": "Un jaguar está sentado junto a un muro, con su pelaje lleno de manchas en forma de roseta. Es el felino más grande de América.",
-      "desc_en": "A jaguar sits beside a wall, its coat covered with rosette-shaped spots. It is the largest cat in the Americas.",
+      "desc_es": "Un jaguar está sentado junto a un muro, con su pelaje lleno de manchas en forma de roseta. Es el felino más grande de América. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A jaguar sits beside a wall, its coat covered with rosette-shaped spots. It is the largest cat in the Americas. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/42.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Un jaguar está sentado junto a un muro, con su pelaje lleno de manchas en forma de roseta. Es el felino más grande de América.",
-      "note_en": "A jaguar sits beside a wall, its coat covered with rosette-shaped spots. It is the largest cat in the Americas."
+      "note_es": "Un jaguar está sentado junto a un muro, con su pelaje lleno de manchas en forma de roseta. Es el felino más grande de América. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A jaguar sits beside a wall, its coat covered with rosette-shaped spots. It is the largest cat in the Americas. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 43,
@@ -690,13 +690,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Cabeza de camello detrás de una baranda",
       "title_en": "Camel's Head behind a Railing",
-      "desc_es": "Un camello asoma la cabeza detrás de una baranda, con vegetación al fondo. Su hocico alargado y sus orejas pequeñas lo hacen inconfundible.",
-      "desc_en": "A camel pokes its head over a railing, with vegetation behind it. Its long muzzle and small ears make it unmistakable.",
+      "desc_es": "Un camello asoma la cabeza detrás de una baranda, con vegetación al fondo. Su hocico alargado y sus orejas pequeñas lo hacen inconfundible. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A camel pokes its head over a railing, with vegetation behind it. Its long muzzle and small ears make it unmistakable. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/43.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Un camello asoma la cabeza detrás de una baranda, con vegetación al fondo. Su hocico alargado y sus orejas pequeñas lo hacen inconfundible.",
-      "note_en": "A camel pokes its head over a railing, with vegetation behind it. Its long muzzle and small ears make it unmistakable."
+      "note_es": "Un camello asoma la cabeza detrás de una baranda, con vegetación al fondo. Su hocico alargado y sus orejas pequeñas lo hacen inconfundible. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A camel pokes its head over a railing, with vegetation behind it. Its long muzzle and small ears make it unmistakable. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 44,
@@ -706,13 +706,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Iguana sobre un tronco inclinado",
       "title_en": "Iguana on a Slanted Trunk",
-      "desc_es": "Una iguana descansa sobre un tronco inclinado, frente a una pared clara. Su cresta y sus escamas dibujan un contorno lleno de detalles.",
-      "desc_en": "An iguana rests on a slanted trunk, in front of a pale wall. Its crest and scales draw an outline full of detail.",
+      "desc_es": "Una iguana descansa sobre un tronco inclinado, frente a una pared clara. Su cresta y sus escamas dibujan un contorno lleno de detalles. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "An iguana rests on a slanted trunk, in front of a pale wall. Its crest and scales draw an outline full of detail. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/44.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Una iguana descansa sobre un tronco inclinado, frente a una pared clara. Su cresta y sus escamas dibujan un contorno lleno de detalles.",
-      "note_en": "An iguana rests on a slanted trunk, in front of a pale wall. Its crest and scales draw an outline full of detail."
+      "note_es": "Una iguana descansa sobre un tronco inclinado, frente a una pared clara. Su cresta y sus escamas dibujan un contorno lleno de detalles. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "An iguana rests on a slanted trunk, in front of a pale wall. Its crest and scales draw an outline full of detail. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 45,
@@ -722,13 +722,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Pavo real de espaldas con la cola abierta",
       "title_en": "Peacock from Behind with Tail Spread",
-      "desc_es": "Un pavo real, visto de espaldas, despliega su larga cola sobre el césped. Las plumas de la cola forman un abanico lleno de formas para colorear.",
-      "desc_en": "A peacock, seen from behind, spreads its long train across the grass. The tail feathers form a fan full of shapes to color.",
+      "desc_es": "Un pavo real, visto de espaldas, despliega su larga cola sobre el césped. Las plumas de la cola forman un abanico lleno de formas para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A peacock, seen from behind, spreads its long train across the grass. The tail feathers form a fan full of shapes to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/45.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Un pavo real, visto de espaldas, despliega su larga cola sobre el césped. Las plumas de la cola forman un abanico lleno de formas para colorear.",
-      "note_en": "A peacock, seen from behind, spreads its long train across the grass. The tail feathers form a fan full of shapes to color."
+      "note_es": "Un pavo real, visto de espaldas, despliega su larga cola sobre el césped. Las plumas de la cola forman un abanico lleno de formas para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A peacock, seen from behind, spreads its long train across the grass. The tail feathers form a fan full of shapes to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 46,
@@ -738,13 +738,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Pava real junto al agua",
       "title_en": "Peahen beside the Water",
-      "desc_es": "Una pava real camina junto al agua, cerca de un arroyo, con piedras, una baranda de madera y vegetación alrededor.",
-      "desc_en": "A peahen walks beside the water, near a stream, with stones, a wooden railing and vegetation around it.",
+      "desc_es": "Una pava real camina junto al agua, cerca de un arroyo, con piedras, una baranda de madera y vegetación alrededor. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A peahen walks beside the water, near a stream, with stones, a wooden railing and vegetation around it. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/46.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Una pava real camina junto al agua, cerca de un arroyo, con piedras, una baranda de madera y vegetación alrededor.",
-      "note_en": "A peahen walks beside the water, near a stream, with stones, a wooden railing and vegetation around it."
+      "note_es": "Una pava real camina junto al agua, cerca de un arroyo, con piedras, una baranda de madera y vegetación alrededor. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A peahen walks beside the water, near a stream, with stones, a wooden railing and vegetation around it. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 47,
@@ -754,13 +754,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Ave oscura posada sobre un techo",
       "title_en": "Dark Bird Perched on a Roof",
-      "desc_es": "Un ave de plumaje oscuro se posa de espaldas sobre un techo, junto a una baranda. Su silueta deja un área amplia para colorear.",
-      "desc_en": "A dark-plumaged bird perches with its back turned on a roof, beside a railing. Its silhouette leaves a wide area to color.",
+      "desc_es": "Un ave de plumaje oscuro se posa de espaldas sobre un techo, junto a una baranda. Su silueta deja un área amplia para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A dark-plumaged bird perches with its back turned on a roof, beside a railing. Its silhouette leaves a wide area to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/47.jpg",
       "width": 1600,
       "height": 1200,
-      "note_es": "Un ave de plumaje oscuro se posa de espaldas sobre un techo, junto a una baranda. Su silueta deja un área amplia para colorear.",
-      "note_en": "A dark-plumaged bird perches with its back turned on a roof, beside a railing. Its silhouette leaves a wide area to color."
+      "note_es": "Un ave de plumaje oscuro se posa de espaldas sobre un techo, junto a una baranda. Su silueta deja un área amplia para colorear. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A dark-plumaged bird perches with its back turned on a roof, beside a railing. Its silhouette leaves a wide area to color. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     },
     {
       "num": 48,
@@ -770,13 +770,13 @@
       "bloque_en": "Andean Wildlife & Farewell",
       "title_es": "Danta recostada junto a la laguna",
       "title_en": "Tapir Resting beside the Lagoon",
-      "desc_es": "Una danta descansa recostada sobre la orilla de piedra, junto a la laguna. La danta, o tapir, es uno de los mamíferos más grandes de los bosques de Sudamérica.",
-      "desc_en": "A tapir lies resting on the stony shore beside the lagoon. The tapir is one of the largest mammals of South America's forests.",
+      "desc_es": "Una danta descansa recostada sobre la orilla de piedra, junto a la laguna. La danta, o tapir, es uno de los mamíferos más grandes de los bosques de Sudamérica. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "desc_en": "A tapir lies resting on the stony shore beside the lagoon. The tapir is one of the largest mammals of South America's forests. The photograph was taken at Chorros de Milla Zoological Park in Mérida.",
       "image": "fotos/48.jpg",
       "width": 640,
       "height": 480,
-      "note_es": "Una danta descansa recostada sobre la orilla de piedra, junto a la laguna. La danta, o tapir, es uno de los mamíferos más grandes de los bosques de Sudamérica.",
-      "note_en": "A tapir lies resting on the stony shore beside the lagoon. The tapir is one of the largest mammals of South America's forests."
+      "note_es": "Una danta descansa recostada sobre la orilla de piedra, junto a la laguna. La danta, o tapir, es uno de los mamíferos más grandes de los bosques de Sudamérica. La fotografía se tomó en el Parque Zoológico Chorros de Milla, en Mérida.",
+      "note_en": "A tapir lies resting on the stony shore beside the lagoon. The tapir is one of the largest mammals of South America's forests. The photograph was taken at Chorros de Milla Zoological Park in Mérida."
     }
   ],
   "description_es": "Libro de colorear con 48 paisajes reales de Mérida, dibujados a partir de fotografías de viaje: valles y pueblos andinos, el Teleférico entre la niebla, cordilleras, jardines, lagunas y fauna. Las ediciones en español e inglés comparten las mismas fotos originales a color.",
