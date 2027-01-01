@@ -81,6 +81,36 @@
       "cover_en": "/libros/merida-vol-3/cover-en.jpg",
       "cover_width": 1200,
       "cover_height": 1200
+    },
+    {
+      "slug": "oriente-vol-1",
+      "status": "available",
+      "data": "/libros/oriente-vol-1/oriente_vol1.json",
+      "json": "oriente_vol1.json",
+      "plates": 48,
+      "title_es": "Oriente de Venezuela, Vol. 1: Miradores, cardones y manglares para colorear",
+      "title_en": "Eastern Venezuela, Vol. 1: Viewpoints, Cacti and Mangroves Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/oriente-vol-1/cover-es.jpg",
+      "cover_en": "/libros/oriente-vol-1/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
+    },
+    {
+      "slug": "oriente-vol-2",
+      "status": "available",
+      "data": "/libros/oriente-vol-2/oriente_vol2.json",
+      "json": "oriente_vol2.json",
+      "plates": 48,
+      "title_es": "Oriente de Venezuela, Vol. 2: Cascadas, playas y rincones costeros para colorear",
+      "title_en": "Eastern Venezuela, Vol. 2: Waterfalls, Beaches and Coastal Scenes Coloring Book",
+      "blurb_es": "48 paisajes reales de Venezuela, con las fotos originales a color de cada lámina.",
+      "blurb_en": "48 real landscapes of Venezuela, with the original color photos for every plate.",
+      "cover_es": "/libros/oriente-vol-2/cover-es.jpg",
+      "cover_en": "/libros/oriente-vol-2/cover-en.jpg",
+      "cover_width": 1200,
+      "cover_height": 1200
     }
   ],
   "upcoming": []
